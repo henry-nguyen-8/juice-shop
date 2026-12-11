@@ -1,0 +1,19 @@
+{
+  "extends": "@istanbuljs/nyc-config-typescript",
+  "all": true,
+  "include": [
+    "routes/basketItems.ts",
+    "routes/wallet.ts",
+    "routes/coupon.ts",
+    "routes/payment.ts",
+    "routes/delivery.ts",
+    "routes/deluxe.ts",
+    "routes/changePassword.ts",
+    "routes/resetPassword.ts",
+    "routes/2fa.ts",
+    "routes/captcha.ts",
+    "routes/profileImageFileUpload.ts"
+  ],
+  "reporter": ["html", "lcov", "json", "text"],
+  "report-dir": "./coverage/group-unit"
+}
